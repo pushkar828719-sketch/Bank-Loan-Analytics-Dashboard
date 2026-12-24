@@ -102,15 +102,13 @@ Value
 
 Values shown are from the dashboard screenshots.
 
-# Dashboard Screenshots
+## Dashboard Screenshots
 
-# Summary Dashboard
+## Summary Dashboard
+![Summary Dashboard](Summary-Dashboard.png)
 
-"C:\Users\sharm\OneDrive\Desktop\GITHUB FOLDER\Summary-Dashboard.png"
-
-# Overview Dashboard
-
-"C:\Users\sharm\OneDrive\Desktop\GITHUB FOLDER\Overview-Dashboard.png"
+## Overview Dashboard
+![Overview Dashboard](Overview-Dashboard.png)
 
 # Author 
 Pushkar Sharma
